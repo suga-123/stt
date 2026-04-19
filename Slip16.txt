@@ -1,0 +1,151 @@
+Q1) Design a Test Plan for Chat / Messaging Application.	15
+🔹 Test Plan Identifier TP_CHAT_01
+🔹 Introduction
+This document describes the testing process for the Chat/Messaging Application which allows users to send and receive messages, media files, and notifications in real time.
+
+ 
+🔹 Purpose
+
+To ensure the application works correctly, securely, and delivers messages without delay or loss.
+
+🔹 Objectives and Tasks
+
+•	Verify messaging functionality
+•	Ensure real-time message delivery
+•	Identify and fix defects
+
+🔹 Scope
+In Scope:
+
+•	User login/logout
+•	One-to-one chat
+•	Group chat
+•	Media sharing
+•	Notifications
+
+Out of Scope:
+
+•	Third-party integrations
+•	Backend server logic
+
+🔹 Test Strategy
+
+•	Functional Testing
+•	Performance Testing
+•	Security Testing
+•	Usability Testing
+
+🔹 Test Items
+
+•	Login module
+•	Chat module
+•	Notification module
+•	Media sharing module
+ 
+ 
+🔹 Software Risk Issues
+
+•	Message delay or loss
+•	App crash
+•	Unauthorized access
+•	Network dependency
+
+🔹 Features to be Tested
+
+•	Sending/receiving messages
+•	Typing indicators
+•	Message delivery status (sent/delivered/read)
+•	Notifications
+•	Media file upload/download
+
+🔹 Features Not to be Tested
+
+•	Internal server processing
+•	External APIs
+
+🔹 Approach
+
+•	Design test cases
+•	Execute tests
+•	Record defects
+•	Perform regression testing
+
+🔹 Item Pass / Fail Criteria
+
+•	Pass: Message sent/received correctly
+•	Fail: Message delay, failure, or wrong behavior
+
+🔹 Suspension Criteria and Resumption
+
+•	Suspend if app crashes or server fails
+•	Resume after issue is resolved
+ 
+ 
+🔹 Test Deliverables
+
+•	Test Plan
+•	Test Cases
+•	Defect Reports
+•	Test Summary Report
+
+🔹 Remaining Test Tasks
+
+•	Regression testing
+•	Final validation
+
+🔹 Environmental Needs
+
+•	Mobile device (Android/iOS)
+•	Internet connection
+•	Test accounts
+
+🔹 Staffing and Training Needs
+
+•	QA testers
+•	Training on chat features
+
+🔹 Responsibilities
+
+•	Tester: Execute test cases
+•	Developer: Fix defects
+•	Test Lead: Monitor testing
+
+🔹 Schedule
+
+•	Planning: 2 days
+•	Test Case Design: 3 days
+•	Execution: 5 days
+•	Retesting: 2 days
+ 
+ 
+🔹 Planning Risks and Contingencies
+
+•	Risk: Network failure → Use stable internet
+•	Risk: Server downtime → Backup server
+
+🔹 Approvals
+
+•	Test Manager
+•	Project Manager
+
+
+
+
+
+Q2) Write a defect report for Calculator showing wrong addition result.	10
+
+1.	Bug ID: DEF_002
+2.	Title: Calculator shows incorrect addition result
+3.	Description: Calculator returns wrong result when adding two numbers
+4.	Steps to Reproduce:
+o	Open calculator
+o	Enter first number (e.g., 10)
+o	Enter second number (e.g., 5)
+o	Click ‘+’ and ‘=’
+5.	Expected Result: Output should be 15
+6.	Actual Result: Output shows incorrect value (e.g., 14)
+7.	Severity: High
+8.	Priority: High
+9.	Environment: Windows OS, Calculator Application
+10.	Status: Open
+11.	Assigned: Developer

@@ -1,0 +1,122 @@
+Q1) Design a Test Plan for Library Management System.	15
+🔹 Test Plan Identifier TP_LMS_01
+🔹 Introduction
+This document describes the testing process for the Library Management System, which manages book records, member details, issue/return of books, and fines.
+🔹 Purpose
+To ensure the system works correctly, efficiently, and meets user requirements.
+
+🔹 Objectives and Tasks
+
+•	Verify all modules (books, members, transactions)
+•	Ensure accurate issue/return operations
+•	Detect and fix defects
+
+🔹 Scope
+In Scope:
+
+•	Book management (add, update, delete)
+•	Member registration
+•	Issue/Return books
+ 
+•	Fine calculation
+
+Out of Scope:
+
+•	External payment systems
+•	Third-party integrations
+
+🔹 Test Strategy
+
+•	Functional Testing
+•	Integration Testing
+•	System Testing
+•	Performance Testing
+
+🔹 Test Items
+
+•	Book module
+•	Member module
+•	Transaction module
+
+🔹 Software Risk Issues
+
+•	Data loss
+•	Incorrect fine calculation
+•	System crash
+
+🔹 Features to be Tested
+
+•	Add/Search books
+•	Member registration
+•	Issue/Return process
+•	Fine calculation accuracy
+
+🔹 Features Not to be Tested
+
+•	External APIs
+•	Payment gateway logic
+ 
+ 
+🔹 Approach
+
+•	Design test cases
+•	Execute test cases
+•	Record defects
+•	Perform retesting
+
+🔹 Item Pass / Fail Criteria
+
+•	Pass: Output matches expected result
+•	Fail: Any mismatch
+
+🔹 Suspension Criteria and Resumption
+
+•	Suspend if system crashes
+•	Resume after bug fix
+
+🔹 Test Deliverables
+
+•	Test Plan
+•	Test Cases
+•	Defect Reports
+•	Test Summary Report
+
+🔹 Remaining Test Tasks
+
+•	Regression testing
+•	Final validation
+
+🔹 Environmental Needs
+
+•	Computer system
+•	Database server
+•	Application software
+
+ 
+🔹 Staffing and Training Needs
+
+•	QA testers
+•	Training on system modules
+
+🔹 Responsibilities
+
+•	Tester: Execute test cases
+•	Developer: Fix bugs
+•	Test Lead: Monitor testing
+
+🔹 Schedule
+
+•	Planning: 2 days
+•	Test Case Design: 3 days
+•	Execution: 5 days
+•	Retesting: 2 days
+
+🔹 Planning Risks and Contingencies
+
+•	Risk: Data loss → Backup system
+•	Risk: Delay → Adjust schedule
+
+🔹 Approvals
+
+•	Test Manager
+•	Project Manager

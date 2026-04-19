@@ -1,0 +1,150 @@
+Q1) Write a Test Plan for E-learning Platform.	15
+ 
+1.	Test Plan Identifier
+ELP_TP_01
+
+2.	Introduction
+This document describes the testing process for the E-learning Platform used for online courses, video lectures, and assessments.
+
+3.	Purpose
+To ensure the platform works efficiently, securely, and provides a smooth learning experience.
+
+4.	Objectives and Tasks
+•	Verify all modules functionality
+•	Ensure performance and usability
+•	Detect and fix defects
+
+5.	Scope
+Includes user registration, login, course access, video streaming, quizzes, and certificates.
+
+6.	Test Strategy
+
+•	Functional Testing
+•	Usability Testing
+•	Performance Testing
+•	Security Testing
+
+7.	Test Items
+•	Login/Register Module
+•	Course Module
+•	Video Player
+•	Quiz/Assessment Module
+•	Certificate Generation
+
+8.	Software Risk Issues
+
+•	Server downtime
+•	Video buffering issues
+•	Data loss
+•	Unauthorized access
+
+9.	Features to be Tested
+
+•	User login and registration
+ 
+•	Course enrollment
+•	Video playback
+•	Quiz submission
+•	Result generation
+
+10.	Features Not to be Tested
+
+•	Third-party video hosting internals
+•	External payment systems
+
+11.	Approach
+•	Prepare test cases
+•	Execute test scenarios
+•	Record results
+•	Report defects
+
+12.	Item Pass / Fail Criteria
+•	Pass: Expected output achieved
+•	Fail: System does not meet requirements
+
+13.	Suspension Criteria and Resumption
+
+•	Suspend if critical errors occur
+•	Resume after issue resolution
+
+14.	Test Deliverables
+
+•	Test Plan
+•	Test Cases
+•	Defect Reports
+•	Test Summary Report
+
+15.	Remaining Test Tasks
+•	Regression testing
+•	Load testing
+
+16.	Environmental Needs (Test Environment)
+
+•	OS: Windows/Linux
+•	Browser: Chrome/Firefox
+•	Internet connection
+ 
+17.	Staffing and Training Needs
+•	Skilled testers
+•	Training on platform usage
+
+18.	Responsibilities
+
+•	Testers: Execute testing
+•	Developers: Fix bugs
+•	Manager: Monitor progress
+
+19.	Schedule
+
+•	Planning: 2 days
+•	Execution: 6 days
+•	Reporting: 2 days
+
+20.	Planning Risks and Contingencies
+
+•	Risk: Server crash
+•	Solution: Backup server
+
+
+
+Q2) Write a defect report for Application crashes on clicking Submit button. 10
+Defect Report
+
+1.	Defect ID:
+DEF_001
+
+2.	Defect Title:
+Application crashes on clicking Submit button
+
+3.	Description:
+The application crashes when the user clicks the Submit button after entering data in the form.
+
+4.	Module:
+Form Submission Module
+
+5.	Severity:
+Critical
+ 
+6.	Priority:
+High
+
+7.	Environment:
+
+•	OS: Windows 10
+•	Browser: Chrome
+
+8.	Steps to Reproduce:
+
+1.	Open the application
+2.	Navigate to form page
+3.	Enter valid data
+4.	Click on Submit button
+
+9.	Expected Result:
+Form should be submitted successfully and confirmation message displayed.
+
+10.	Actual Result:
+Application crashes and closes unexpectedly.
+
+11.	Status:
+Open

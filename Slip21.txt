@@ -1,0 +1,92 @@
+Q1) Prepare a bug report for ATM allows withdrawal without sufficient balance.	10
+
+1.	Bug ID:
+ATM_001
+
+2.	Bug Title:
+ATM allows withdrawal without sufficient balance
+
+3.	Description:
+The ATM system allows users to withdraw money even when the account balance is less than the withdrawal amount.
+
+4.	Module:
+Withdrawal Module
+ 
+5.	Severity:
+Critical
+
+6.	Priority:
+High
+
+7.	Environment:
+
+•	ATM Machine / Banking System
+•	OS: Embedded System / Windows
+•	Network: Online
+
+8.	Steps to Reproduce:
+
+1.	Insert ATM card
+2.	Enter valid PIN
+3.	Select Withdrawal option
+4.	Enter amount greater than available balance
+5.	Click Confirm
+
+9.	Expected Result:
+System should display “Insufficient Balance” and prevent transaction.
+
+10.	Actual Result:
+System allows withdrawal and dispenses money.
+
+11.	Status:
+Open
+
+12.	Reported By:
+Tester
+
+13.	Assigned To:
+Developer
+
+
+
+
+Q2) Write a java Program to calculate Grades for students as per marks scored . Write Test cases for this code.
+15M
+
+import java.util.Scanner;
+ 
+public class StudentGrade {
+
+public static void main(String[] args) { Scanner sc = new Scanner(System.in);
+
+
+System.out.print("Enter marks: "); int marks = sc.nextInt();
+
+
+if (marks >= 90 && marks <= 100) { System.out.println("Grade: A");
+} else if (marks >= 75) { System.out.println("Grade: B");
+} else if (marks >= 60) { System.out.println("Grade: C");
+} else if (marks >= 50) { System.out.println("Grade: D");
+} else if (marks >= 0) { System.out.println("Grade: Fail");
+} else {
+
+System.out.println("Invalid Marks");
+
+}
+ 
+}
+
+}
+
+Test Case ID Input Marks	Expected Output	Actual Output Status
+
+TC01	95	Grade A	A	Pass
+TC02	80	Grade B	B	Pass
+TC03	65	Grade C	C	Pass
+TC04	55	Grade D	D	Pass
+TC05	40	Fail	Fail	Pass
+TC06	100	Grade A	A	Pass
+TC07	0	Fail	Fail	Pass
+TC08	-5	Invalid Marks	Invalid	Pass
+TC09	110	Invalid Marks (optional validation)	Not handled	Fail
+

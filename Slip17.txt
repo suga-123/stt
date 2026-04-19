@@ -1,0 +1,149 @@
+Q1) Write a Test Plan for Inventory Management System.	10
+
+1.	Test Plan Identifier
+IMS_TP_01
+
+2.	Introduction
+This document describes the testing approach for the Inventory Management System used to manage products, stock, suppliers, and orders.
+
+3.	Purpose
+To ensure the system works correctly and meets business requirements.
+
+4.	Objectives and Tasks
+
+•	Verify all modules
+•	Detect defects
+•	Ensure system reliability
+
+5.	Scope
+Testing includes product management, stock updates, supplier details, and order processing.
+
+6.	Test Strategy
+
+•	Manual Testing
+•	Functional Testing
+•	Integration Testing
+•	System Testing
+
+7.	Test Items
+
+•	Login Module
+•	Product Module
+•	Stock Module
+•	Supplier Module
+•	Reports
+
+8.	Software Risk Issues
+•	Data loss
+•	Incorrect stock update
+•	System crash
+
+9.	Features to be Tested
+ 
+•	Add/Edit/Delete products
+•	Stock management
+•	Order processing
+•	Report generation
+
+10.	Features Not to be Tested
+
+•	External systems
+•	Hardware components
+
+11.	Approach
+•	Design test cases
+•	Execute manually
+•	Record results
+•	Report bugs
+
+12.	Item Pass / Fail Criteria
+•	Pass: Correct output
+•	Fail: Incorrect output
+
+13.	Suspension Criteria and Resumption
+
+•	Suspend if major defect found
+•	Resume after fix
+
+14.	Test Deliverables
+
+•	Test Plan
+•	Test Cases
+•	Defect Reports
+•	Test Summary
+
+15.	Remaining Test Tasks
+•	Regression testing
+•	Performance testing
+
+16.	Environmental Needs (Test Environment)
+
+•	OS: Windows/Linux
+•	DB: MySQL/PostgreSQL
+•	Browser: Chrome
+ 
+17.	Staffing and Training Needs
+•	Skilled testers
+•	Basic system training
+
+18.	Responsibilities
+
+•	Tester: Testing
+•	Developer: Bug fixing
+•	Manager: Monitoring
+
+19.	Schedule
+
+•	Planning: 2 days
+•	Execution: 5 days
+•	Reporting: 2 days
+
+20.	Planning Risks and Contingencies
+
+•	Risk: Delay
+•	Solution: Adjust timeline
+
+
+
+
+Q2) Write a java Program to reverse 3 digit number. Write Test cases for this code.	15
+import java.util.Scanner;
+public class Reverse3Digit { public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+System.out.print("Enter a 3-digit number: "); int num = sc.nextInt();
+ 
+if (num < 100 || num > 999) { System.out.println("Invalid input! Enter a 3-digit number.");
+} else {
+
+int reverse = 0;
+
+
+
+while (num != 0) { int digit = num % 10;
+reverse = reverse * 10 + digit; num = num / 10;
+}
+
+
+
+System.out.println("Reversed number: " + reverse);
+
+}
+
+}
+
+}
+
+
+Test Case ID Input Expected Output Actual Output Status
+
+TC01	123	321	321	Pass
+TC02	456	654	654	Pass
+TC03	100	1	1	Pass
+TC04	999	999	999	Pass
+TC05	120	21	21	Pass
+TC06	12	Invalid input	Invalid	Pass
+TC07	1000	Invalid input	Invalid	Pass
+ 
+Test Case ID Input Expected Output Actual Output Status
+TC08	-123  Invalid input	Invalid	Pass
+

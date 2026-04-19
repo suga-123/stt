@@ -1,0 +1,58 @@
+Q2) Write a Java Program to check whether a number is prime. Design test cases for it.	15M
+
+import java.util.Scanner;
+
+
+
+public class PrimeNumber {
+
+public static void main(String[] args) {
+ 
+Scanner sc = new Scanner(System.in);
+
+
+
+System.out.print("Enter a number: "); int n = sc.nextInt();
+
+
+int count = 0;
+
+
+
+if (n <= 1) { System.out.println("Not Prime");
+} else {
+
+for (int i = 1; i <= n; i++) { if (n % i == 0) {
+count++;
+
+}
+
+}
+
+
+
+if (count == 2) { System.out.println("Prime Number");
+} else {
+
+System.out.println("Not Prime");
+
+}
+ 
+}
+
+}
+
+}
+
+TC ID Input (n) Expected Output Actual Output Status
+
+TC_01 2	Prime Number	Prime	Pass
+TC_02 3	Prime Number	Prime	Pass
+TC_03 4	Not Prime	Not Prime	Pass
+TC_04 5	Prime Number	Prime	Pass
+TC_05 1	Not Prime	Not Prime	Pass
+TC_06 0	Not Prime	Not Prime	Pass
+TC_07 -5	Not Prime	Not Prime	Pass
+TC_08 9	Not Prime	Not Prime	Pass
+TC_09 11	Prime Number	Prime	Pass
+TC_10 15	Not Prime	Not Prime	Pass

@@ -1,0 +1,44 @@
+Q2) Write a java Program to calculate Grades for students as per marks scored.
+
+Write Test cases for this code.
+import java.util.Scanner;	15M
+
+
+
+public class GradeCalculator {
+
+public static void main(String[] args) { Scanner sc = new Scanner(System.in);
+
+
+System.out.print("Enter marks: "); int marks = sc.nextInt();
+
+
+if (marks >= 90) { System.out.println("Grade: A");
+} else if (marks >= 75) {
+ 
+System.out.println("Grade: B");
+
+} else if (marks >= 60) { System.out.println("Grade: C");
+} else if (marks >= 50) { System.out.println("Grade: D");
+} else {
+
+System.out.println("Grade: Fail");
+
+}
+
+}
+
+}
+
+TC ID Input Marks Expected Grade Actual Result Status
+
+TC_01 95	A	A	Pass
+TC_02 80	B	B	Pass
+TC_03 65	C	C	Pass
+TC_04 55	D	D	Pass
+TC_05 40	Fail	Fail	Pass
+TC_06 90	A	A	Pass
+TC_07 75	B	B	Pass
+TC_08 60	C	C	Pass
+TC_09 50	D	D	Pass
+TC_10 0	Fail	Fail	Pass

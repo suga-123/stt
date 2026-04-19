@@ -1,0 +1,130 @@
+Q1) Design a Test Plan for ATM Banking System.	15
+🔹 Test Plan Identifier TP_ATM_01
+
+ 
+🔹 Introduction
+
+This document describes the testing process for the ATM Banking System, which allows users to perform banking operations like cash withdrawal, balance inquiry, and fund transfer.
+
+🔹 Purpose
+
+To ensure the ATM system works accurately, securely, and reliably.
+
+🔹 Objectives and Tasks
+
+•	Validate all ATM transactions
+•	Ensure secure authentication (PIN)
+•	Detect and fix defects
+
+🔹 Scope
+In Scope:
+
+•	Card validation
+•	PIN authentication
+•	Cash withdrawal
+•	Balance inquiry
+•	Fund transfer
+
+Out of Scope:
+
+•	Bank backend processing
+•	Third-party network systems
+
+🔹 Test Strategy
+
+•	Functional Testing
+•	Security Testing
+•	Performance Testing
+•	Usability Testing
+
+ 
+🔹 Test Items
+
+•	ATM machine interface
+•	Card reader
+•	Transaction processing module
+
+🔹 Software Risk Issues
+
+•	Incorrect cash dispensing
+•	Unauthorized access
+•	Network failure
+
+🔹 Features to be Tested
+
+•	Valid/Invalid PIN
+•	Cash withdrawal limits
+•	Balance check accuracy
+•	Transaction receipt
+
+🔹 Features Not to be Tested
+
+•	Internal banking system logic
+•	External payment networks
+
+🔹 Approach
+
+•	Design test cases
+•	Execute transactions
+•	Record results
+•	Fix defects and retest
+
+🔹 Item Pass / Fail Criteria
+
+•	Pass: Correct transaction and output
+•	Fail: Any mismatch or error
+
+ 
+🔹 Suspension Criteria and Resumption
+
+•	Suspend if ATM crashes or network fails
+•	Resume after issue resolution
+
+🔹 Test Deliverables
+
+•	Test Plan
+•	Test Cases
+•	Defect Reports
+•	Test Summary Report
+
+🔹 Remaining Test Tasks
+
+•	Regression testing
+•	Final system validation
+
+🔹 Environmental Needs
+
+•	ATM simulator / machine
+•	Bank server connection
+•	Test cards and PINs
+
+🔹 Staffing and Training Needs
+
+•	QA testers
+•	Training on ATM operations
+
+🔹 Responsibilities
+
+•	Tester: Execute test cases
+•	Developer: Fix issues
+•	Test Lead: Supervise testing
+
+ 
+🔹 Schedule
+
+•	Planning: 2 days
+•	Test Case Design: 3 days
+•	Execution: 5 days
+•	Retesting: 2 days
+
+🔹 Planning Risks and Contingencies
+
+•	Risk: Network failure → Backup connection
+•	Risk: Hardware failure → Use simulator
+
+🔹 Approvals
+
+•	Test Manager
+•	Project Manager
+•	Client
+

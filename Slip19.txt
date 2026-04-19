@@ -1,0 +1,133 @@
+Q1) Design a Test Plan for Online Payment System.	15
+
+1.	Test Plan Identifier
+OPS_TP_01
+
+2.	Introduction
+This document defines the testing strategy for the Online Payment System used for secure online transactions.
+
+3.	Purpose
+To ensure accurate, secure, and reliable payment processing.
+
+4.	Objectives and Tasks
+
+•	Verify payment functionality
+•	Ensure security of transactions
+•	Identify and fix defects
+
+5.	Scope
+Includes login, payment processing, transaction history, and notifications.
+
+6.	Test Strategy
+
+•	Functional Testing
+•	Security Testing
+•	Integration Testing
+•	Performance Testing
+
+7.	Test Items
+
+•	Login Module
+•	Payment Gateway
+•	Transaction Module
+•	Notification System
+
+8.	Software Risk Issues
+•	Transaction failure
+•	Data leakage
+•	Duplicate payments
+•	Network issues
+
+9.	Features to be Tested
+ 
+•	User authentication
+•	Payment via Debit/Credit/UPI
+•	Transaction status
+•	Receipt generation
+
+10.	Features Not to be Tested
+
+•	Bank internal systems
+•	Third-party gateway internals
+
+11.	Approach
+•	Prepare test cases
+•	Execute test scenarios
+•	Log defects
+•	Retest after fixes
+
+12.	Item Pass / Fail Criteria
+•	Pass: Payment successful
+•	Fail: Payment failed or incorrect
+
+13.	Suspension Criteria and Resumption
+
+•	Suspend testing if critical defect occurs
+•	Resume after fixing issues
+
+14.	Test Deliverables
+
+•	Test Plan
+•	Test Cases
+•	Defect Reports
+•	Test Summary Report
+
+15.	Remaining Test Tasks
+•	Load testing
+•	Security testing
+
+16.	Environmental Needs (Test Environment)
+
+•	OS: Windows/Linux
+•	Browser: Chrome/Firefox
+•	Payment sandbox
+ 
+17.	Staffing and Training Needs
+•	Skilled testers
+•	Security awareness training
+
+18.	Responsibilities
+
+•	Testers: Execute testing
+•	Developers: Fix bugs
+•	Manager: Monitor progress
+
+19.	Schedule
+
+•	Planning: 2 days
+•	Execution: 6 days
+•	Reporting: 2 days
+
+20.	Planning Risks and Contingencies
+
+•	Risk: Server downtime
+•	Solution: Backup system
+Q2) Write a Java Program swap two numbers. Design test cases for this code.	10
+import java.util.Scanner;
+public class SwapNumbers {
+public static void main(String[] args) { Scanner sc = new Scanner(System.in);
+System.out.print("Enter first number: "); int a = sc.nextInt();
+ 
+System.out.print("Enter second number: "); int b = sc.nextInt();
+
+
+int temp; temp = a;
+a = b;
+
+b = temp;
+
+
+
+System.out.println("After swapping:"); System.out.println("a = " + a + ", b = " + b);
+}
+
+}
+
+Test Case ID Input (a, b) Expected Output (a, b) Actual Output Status
+
+TC01	(10, 20)	(20, 10)	(20, 10)	Pass
+TC02	(5, 5)	(5, 5)	(5, 5)	Pass
+TC03	(0, 7)	(7, 0)	(7, 0)	Pass
+TC04	(-3, 9)	(9, -3)	(9, -3)	Pass
+TC05	(-5, -10)	(-10, -5)	(-10, -5)	Pass
+TC06	(1000, 2000)	(2000, 1000)	(2000, 1000)	Pass

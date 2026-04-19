@@ -1,0 +1,128 @@
+Q1) Write a Test Plan for Mobile Calculator Application.
+🔹 Test Plan Identifier TP_CALC_01
+ 
+15M
+ 
+
+ 
+🔹 Introduction
+
+This document describes the testing process for the Mobile Calculator Application, used to perform arithmetic operations like addition, subtraction, multiplication, and division.
+
+ 
+🔹 Purpose
+
+To ensure the calculator performs accurate calculations and works efficiently on mobile devices.
+
+🔹 Objectives and Tasks
+
+•	Verify all arithmetic operations
+•	Ensure correct input/output behavior
+•	Detect and fix defects
+
+🔹 Scope
+In Scope:
+
+•	Basic operations (+, −, ×, ÷)
+•	Input validation
+•	UI buttons functionality
+
+Out of Scope:
+
+•	Scientific calculations (if not included)
+•	External integrations
+
+🔹 Test Strategy
+
+•	Functional Testing
+•	UI Testing
+•	Usability Testing
+•	Performance Testing
+
+🔹 Test Items
+
+•	Calculator UI
+•	Input keypad
+•	Calculation logic
+
+ 
+🔹 Software Risk Issues
+
+•	Incorrect calculations
+•	App crash
+•	Input errors
+
+🔹 Features to be Tested
+
+•	Addition, subtraction, multiplication, division
+•	Decimal input
+•	Clear/reset function
+
+🔹 Features Not to be Tested
+
+•	Advanced/scientific features (if not present)
+
+🔹 Approach
+
+•	Design test cases
+•	Execute operations
+•	Compare results
+•	Fix and retest
+
+🔹 Item Pass / Fail Criteria
+
+•	Pass: Correct calculation result
+•	Fail: Incorrect result or crash
+
+🔹 Suspension Criteria and Resumption
+
+•	Suspend if app crashes
+•	Resume after fix
+
+🔹 Test Deliverables
+
+•	Test Plan
+ 
+•	Test Cases
+•	Defect Reports
+•	Test Summary Report
+
+🔹 Remaining Test Tasks
+
+•	Regression testing
+•	Final validation
+
+🔹 Environmental Needs
+
+•	Android/iOS mobile device
+•	Calculator app installed
+
+🔹 Staffing and Training Needs
+
+•	QA tester
+•	Basic training on app usage
+
+🔹 Responsibilities
+
+•	Tester: Execute tests
+•	Developer: Fix bugs
+•	Test Lead: Supervise
+
+🔹 Schedule
+
+•	Planning: 1 day
+•	Test Case Design: 2 days
+•	Execution: 3 days
+•	Retesting: 1–2 days
+
+🔹 Planning Risks and Contingencies
+
+•	Risk: App crash → Debug and fix
+ 
+•	Risk: Wrong results → Recheck logic
+
+🔹 Approvals
+
+•	Test Manager
+•	Project Manager
+

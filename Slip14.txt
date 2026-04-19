@@ -1,0 +1,140 @@
+Q1) Design a Test Plan for Online Examination System.	15
+🔹 Test Plan Identifier TP_OES_01
+🔹 Introduction
+This document describes the testing process for the Online Examination System, which allows students to register, login, take exams, and view results online.
+🔹 Purpose
+To ensure the system works correctly, securely, and handles exams without errors.
+
+🔹 Objectives and Tasks
+
+•	Validate exam functionality
+•	Ensure secure login and access
+•	Detect and fix defects
+
+🔹 Scope
+In Scope:
+
+•	Student registration & login
+•	Exam start/submit
+•	Timer functionality
+•	Result generation
+
+Out of Scope:
+
+•	External integrations
+•	Third-party services
+ 
+ 
+🔹 Test Strategy
+
+•	Functional Testing
+•	Security Testing
+•	Performance Testing
+•	Usability Testing
+
+🔹 Test Items
+
+•	Login module
+•	Exam module
+•	Result module
+
+🔹 Software Risk Issues
+
+•	System crash during exam
+•	Data loss
+•	Unauthorized access
+
+🔹 Features to be Tested
+
+•	Login with valid/invalid credentials
+•	Exam timer accuracy
+•	Auto-submit on timeout
+•	Result calculation
+
+🔹 Features Not to be Tested
+
+•	External systems
+•	Payment modules
+
+🔹 Approach
+
+•	Design test cases
+•	Execute test cases
+•	Log defects
+ 
+•	Retest after fixes
+
+🔹 Item Pass / Fail Criteria
+
+•	Pass: System works as expected
+•	Fail: Any incorrect behavior
+
+🔹 Suspension Criteria and Resumption
+
+•	Suspend if system crashes
+•	Resume after fix
+
+🔹 Test Deliverables
+
+•	Test Plan
+•	Test Cases
+•	Defect Reports
+•	Test Summary Report
+
+🔹 Remaining Test Tasks
+
+•	Regression testing
+•	Final validation
+
+🔹 Environmental Needs
+
+•	Computer/mobile device
+•	Internet connection
+•	Test server
+
+🔹 Staffing and Training Needs
+
+•	QA testers
+•	Training on exam system
+
+ 
+🔹 Responsibilities
+
+•	Tester: Execute tests
+•	Developer: Fix bugs
+•	Test Lead: Monitor
+
+🔹 Schedule
+
+•	Planning: 2 days
+•	Test Case Design: 3 days
+•	Execution: 5 days
+•	Retesting: 2 days
+
+🔹 Planning Risks and Contingencies
+
+•	Risk: Server crash → Backup server
+•	Risk: Network failure → Retry mechanism
+
+🔹 Approvals
+
+•	Test Manager
+•	Project Manager
+Q2) Prepare a defect report for Login fails with valid credentials.	10
+•	Bug ID: DEF_001
+•	Title: Login fails with valid credentials
+•	Description: User is unable to login even after entering correct username and password
+•	Steps to Reproduce:
+
+•	Open login page
+•	Enter valid username and password
+•	Click Login button
+
+•	Expected Result: User should login successfully
+•	Actual Result: Login fails and error message is displayed
+ 
+•	Severity: High
+•	Priority: High
+•	Environment: Chrome browser, Windows OS
+•	Status: Open
+•	Assigned: Developer

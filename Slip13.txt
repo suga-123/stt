@@ -1,0 +1,187 @@
+Q1) Write a Java Program to check whether a number is prime. Design test cases for it	10
+
+import java.util.Scanner;
+
+
+
+public class PrimeCheck {
+
+public static void main(String[] args) { Scanner sc = new Scanner(System.in);
+
+
+System.out.print("Enter number: "); int n = sc.nextInt();
+
+
+if (n <= 1) {
+ 
+System.out.println("Not Prime");
+
+} else {
+
+int flag = 1;
+
+
+
+for (int i = 2; i <= n / 2; i++) { if (n % i == 0) {
+flag = 0; break;
+}
+
+}
+
+
+
+if (flag == 1)
+
+System.out.println("Prime Number"); else
+System.out.println("Not Prime");
+
+}
+
+}
+
+}
+
+TC ID Input (n) Expected Output Actual Output Status
+
+TC_01 2	Prime Number	Prime	Pass
+TC_02 3	Prime Number	Prime	Pass
+TC_03 4	Not Prime	Not Prime	Pass
+TC_04 5	Prime Number	Prime	Pass
+ 
+TC ID Input (n) Expected Output Actual Output Status
+
+TC_05 1	Not Prime	Not Prime	Pass
+TC_06 0	Not Prime	Not Prime	Pass
+TC_07 -7	Not Prime	Not Prime	Pass
+TC_08 9	Not Prime	Not Prime	Pass
+
+
+
+
+Q2) Write a Test Plan for Mobile Banking Application.	15
+🔹 Test Plan Identifier TP_MBANK_01
+🔹 Introduction
+This document describes the testing process for the Mobile Banking Application, which allows users to perform banking activities such as login, balance inquiry, fund transfer, bill payment, and transaction history.
+🔹 Purpose
+To ensure the application is secure, reliable, and functions correctly for all banking operations.
+
+🔹 Objectives and Tasks
+
+•	Validate all banking functionalities
+•	Ensure secure authentication (OTP, PIN)
+•	Identify and fix defects
+
+🔹 Scope
+In Scope:
+
+•	User login/logout
+•	Balance inquiry
+ 
+•	Fund transfer
+•	Bill payments
+•	Transaction history
+
+Out of Scope:
+
+•	Internal bank server logic
+•	Third-party payment systems
+
+🔹 Test Strategy
+
+•	Functional Testing
+•	Security Testing
+•	Performance Testing
+•	Usability Testing
+
+🔹 Test Items
+
+•	Login module
+•	Transaction module
+•	Payment module
+•	Notification module
+
+🔹 Software Risk Issues
+
+•	Unauthorized access
+•	Transaction failure
+•	Data leakage
+•	Network issues
+
+🔹 Features to be Tested
+
+•	Login with valid/invalid credentials
+•	OTP verification
+•	Fund transfer accuracy
+•	Payment success/failure
+•	Session timeout
+
+ 
+🔹 Features Not to be Tested
+
+•	Backend banking systems
+•	External APIs internal logic
+
+🔹 Approach
+
+•	Design test cases
+•	Execute transactions
+•	Record results
+•	Perform regression testing
+
+🔹 Item Pass / Fail Criteria
+
+•	Pass: Transaction completed successfully with correct result
+•	Fail: Any incorrect or failed transaction
+
+🔹 Suspension Criteria and Resumption
+
+•	Suspend testing if app crashes or critical defect occurs
+•	Resume after issue is fixed
+
+🔹 Test Deliverables
+
+•	Test Plan
+•	Test Cases
+•	Defect Reports
+•	Test Summary Report
+
+🔹 Remaining Test Tasks
+
+•	Regression testing
+•	Final validation
+
+ 
+🔹 Environmental Needs
+
+•	Android/iOS mobile device
+•	Internet connection
+•	Test bank account
+
+🔹 Staffing and Training Needs
+
+•	QA testers
+•	Training on banking workflows
+
+🔹 Responsibilities
+
+•	Tester: Execute test cases
+•	Developer: Fix defects
+•	Test Lead: Monitor testing
+
+🔹 Schedule
+
+•	Planning: 2 days
+•	Test Case Design: 3 days
+•	Execution: 5 days
+•	Retesting: 2 days
+
+🔹 Planning Risks and Contingencies
+
+•	Risk: Network failure → Use stable connection
+•	Risk: Security issue → Immediate fix and retest
+
+🔹 Approvals
+
+•	Test Manager
+•	Project Manager
+•	Client

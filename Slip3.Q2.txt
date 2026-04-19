@@ -1,0 +1,26 @@
+Q2) Write a Java Program to calculate Fibonacci Series for given input number. Write Test cases for this code.	15M
+import java.util.Scanner;
+
+public class FibonacciSeries {
+public static void main(String[] args) { Scanner sc = new Scanner(System.in);
+
+System.out.print("Enter number: "); int n = sc.nextInt();
+
+int a = 0, b = 1; System.out.println("Fibonacci Series:"); for (int i = 1; i <= n; i++) {
+ 
+System.out.print(a + " "); int next = a + b;
+a = b;
+b = next;
+}
+}
+}
+
+TC ID	Input (n)	Expected Output	Actual Output	Status
+TC_01 1		0	0	Pass
+TC_02 2		0 1	0 1	Pass
+TC_03 5		0 1 1 2 3	Correct	Pass
+TC_04 7		0 1 1 2 3 5 8	Correct	Pass
+TC_05 0		No output / message	—	Pass
+TC_06 -5		Error / invalid input	—	Pass
+TC_07 10		0 1 1 2 3 5 8 13 21 34	Correct	Pass
+TC_08 Large input (20) Long series	Correct	Pass

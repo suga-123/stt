@@ -1,0 +1,123 @@
+Q1) Write a Test Plan for Student Management System.	15
+Test Plan Identifier TP_SMS_01
+🔹 Introduction
+This document describes the testing process for the Student Management System, which manages student records, courses, attendance, and results.
+🔹 Purpose
+To ensure the system functions correctly and maintains accurate student data.
+
+🔹 Objectives and Tasks
+
+•	Verify all modules (student, course, result)
+•	Ensure data accuracy and integrity
+•	Identify and fix defects
+
+🔹 Scope
+In Scope:
+
+•	Student registration
+•	Course management
+•	Attendance tracking
+•	Result processing
+
+Out of Scope:
+
+•	External systems
+•	Payment modules
+
+ 
+🔹 Test Strategy
+
+•	Functional Testing
+•	Integration Testing
+•	System Testing
+•	Performance Testing
+
+🔹 Test Items
+
+•	Student module
+•	Course module
+•	Result module
+
+🔹 Software Risk Issues
+
+•	Data loss
+•	Incorrect result calculation
+•	System crash
+
+🔹 Features to be Tested
+
+•	Add/update/delete student
+•	Course enrollment
+•	Attendance records
+•	Result generation
+
+🔹 Features Not to be Tested
+
+•	External APIs
+•	Third-party integrations
+
+🔹 Approach
+
+•	Design test cases
+•	Execute tests
+•	Log defects
+•	Retest after fixes
+ 
+ 
+🔹 Item Pass / Fail Criteria
+
+•	Pass: Expected result matches actual
+•	Fail: Any mismatch
+
+🔹 Suspension Criteria and Resumption
+
+•	Suspend if system crashes
+•	Resume after fix
+
+🔹 Test Deliverables
+
+•	Test Plan
+•	Test Cases
+•	Defect Reports
+•	Test Summary Report
+
+🔹 Remaining Test Tasks
+
+•	Regression testing
+•	Final validation
+
+🔹 Environmental Needs
+
+•	Computer system
+•	Database server
+•	Application software
+
+🔹 Staffing and Training Needs
+
+•	QA testers
+•	Training on modules
+
+ 
+🔹 Responsibilities
+
+•	Tester: Execute tests
+•	Developer: Fix bugs
+•	Test Lead: Monitor
+
+🔹 Schedule
+
+•	Planning: 2 days
+•	Test Case Design: 3 days
+•	Execution: 5 days
+•	Retesting: 2 days
+
+🔹 Planning Risks and Contingencies
+
+•	Risk: Data loss → Backup system
+•	Risk: Delay → Adjust schedule
+
+🔹 Approvals
+
+•	Test Manager
+•	Project Manager
+•	Client

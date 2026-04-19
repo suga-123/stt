@@ -1,0 +1,46 @@
+Q2) Prepare a defect report for Logout not working properly.	10
+
+1.	Defect ID:
+DEF_002
+
+2.	Defect Title:
+Logout not working properly
+
+3.	Description:
+The logout functionality is not working correctly. After clicking logout, the user is not redirected to the login page and remains logged in.
+
+4.	Module:
+Authentication / Logout Module
+
+5.	Severity:
+High
+
+6.	Priority:
+High
+
+7.	Environment:
+
+•	OS: Windows
+•	Browser: Chrome
+
+8.	Steps to Reproduce:
+
+1.	Login to application
+2.	Click on Logout button
+3.	Observe behavior
+
+9.	Expected Result:
+User should be logged out and redirected to login page.
+
+10.	Actual Result:
+User remains logged in or session is not terminated.
+ 
+11.	Status:
+Open
+
+12.	Reported By:
+Tester
+
+13.	Assigned To:
+Developer
+

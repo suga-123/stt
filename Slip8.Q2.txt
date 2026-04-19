@@ -1,0 +1,17 @@
+Q2) Prepare a defect report for Login fails with valid credentials..	10
+•	Bug ID: DEF_001
+•	Title: Login fails with valid credentials
+•	Description: User is unable to login even after entering correct username and password
+•	Steps to Reproduce:
+•	Open login page
+•	Enter valid username and password
+•	Click on Login button
+
+•	Expected Result: User should login successfully and be redirected to homepage
+•	Actual Result: Login fails and error message is displayed
+•	Severity: High
+•	Priority: High
+•	Environment: Chrome browser, Windows OS
+•	Status: Open
+•	Assigned: Developer
+

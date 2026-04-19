@@ -1,0 +1,124 @@
+Q2) Design a Test Plan for Hospital Management System.	15
+ 
+🔹 Test Plan Identifier TP_HMS_01
+🔹 Introduction
+This document describes the testing process for the Hospital Management System, which manages patient records, doctor details, appointments, billing, and reports.
+🔹 Purpose
+To ensure the system works accurately, securely, and efficiently in managing hospital operations.
+
+🔹 Objectives and Tasks
+
+•	Verify all modules (patient, doctor, billing)
+•	Ensure data accuracy and security
+•	Detect and fix defects
+
+🔹 Scope
+In Scope:
+
+•	Patient registration
+•	Doctor management
+•	Appointment scheduling
+•	Billing system
+
+Out of Scope:
+
+•	External insurance systems
+•	Third-party integrations
+
+🔹 Test Strategy
+
+•	Functional Testing
+ 
+•	Integration Testing
+•	System Testing
+•	Security Testing
+
+🔹 Test Items
+
+•	Patient module
+•	Appointment module
+•	Billing module
+
+🔹 Software Risk Issues
+
+•	Data loss
+•	Incorrect billing
+•	Unauthorized access
+
+🔹 Features to be Tested
+
+•	Patient registration
+•	Appointment booking
+•	Billing accuracy
+•	Record management
+
+🔹 Features Not to be Tested
+
+•	External APIs
+•	Third-party systems
+
+🔹 Approach
+
+•	Design test cases
+•	Execute tests
+•	Log defects
+•	Retest after fixes
+
+ 
+🔹 Item Pass / Fail Criteria
+
+•	Pass: Output matches expected
+•	Fail: Any mismatch
+
+🔹 Suspension Criteria and Resumption
+
+•	Suspend if system crashes
+•	Resume after fix
+
+🔹 Test Deliverables
+
+•	Test Plan
+•	Test Cases
+•	Defect Reports
+•	Test Summary Report
+
+🔹 Remaining Test Tasks
+
+•	Regression testing
+•	Final validation
+
+🔹 Environmental Needs
+
+•	Computer system
+•	Database server
+•	Application software
+
+🔹 Staffing and Training Needs
+
+•	QA testers
+•	Training on modules
+
+🔹 Responsibilities
+
+•	Tester: Execute tests
+ 
+•	Developer: Fix bugs
+•	Test Lead: Monitor
+
+🔹 Schedule
+
+•	Planning: 2 days
+•	Test Case Design: 3 days
+•	Execution: 5 days
+•	Retesting: 2 days
+
+🔹 Planning Risks and Contingencies
+
+•	Risk: Data loss → Backup
+•	Risk: Delay → Adjust schedule
+
+🔹 Approvals
+
+•	Test Manager
+•	Project Manager
+

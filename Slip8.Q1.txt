@@ -1,0 +1,126 @@
+Q1) Write a Test Plan for Online Shopping System.	15
+🔹 Test Plan Identifier TP_SHOP_01
+🔹 Introduction
+This document describes the testing process for the Online Shopping System, which allows users to browse products, add to cart, and place orders.
+🔹 Purpose
+To ensure the system works correctly, securely, and meets user requirements.
+ 
+ 
+🔹 Objectives and Tasks
+
+•	Verify all functionalities (login, search, cart, payment)
+•	Detect and fix defects
+•	Ensure system reliability
+
+🔹 Scope
+In Scope:
+
+•	User Registration & Login
+•	Product Search & View
+•	Add to Cart
+•	Checkout & Payment
+
+Out of Scope:
+
+•	Third-party payment gateway internal processing
+•	External delivery systems
+
+🔹 Test Strategy
+
+•	Functional Testing
+•	Integration Testing
+•	System Testing
+•	Security Testing
+•	Performance Testing
+
+🔹 Test Items
+
+•	Login module
+•	Product module
+•	Cart module
+•	Payment module
+
+🔹 Software Risk Issues
+
+•	Payment failure
+ 
+•	Data security issues
+•	Server downtime
+
+🔹 Features to be Tested
+
+•	User authentication
+•	Product browsing
+•	Cart operations
+•	Order placement
+•	Payment processing
+
+🔹 Features Not to be Tested
+
+•	External APIs internal logic
+•	Third-party services
+
+🔹 Approach
+
+•	Prepare test cases
+•	Execute test cases
+•	Log defects
+•	Perform regression testing
+
+🔹 Item Pass / Fail Criteria
+
+•	Pass: Expected result matches actual
+•	Fail: Any deviation
+
+🔹 Suspension Criteria and Resumption
+
+•	Suspend if system crashes or critical bug occurs
+•	Resume after issue is resolved
+
+🔹 Test Deliverables
+
+•	Test Plan
+ 
+•	Test Cases
+•	Defect Reports
+•	Test Summary Report
+
+🔹 Remaining Test Tasks
+
+•	Regression testing
+•	Final validation
+
+🔹 Environmental Needs
+
+•	Web browser (Chrome, Firefox)
+•	Internet connection
+•	Test server/database
+
+🔹 Staffing and Training Needs
+
+•	QA testers
+•	Training on system modules
+
+🔹 Responsibilities
+
+•	Tester: Execute tests
+•	Developer: Fix bugs
+•	Test Lead: Monitor testing
+
+🔹 Schedule
+
+•	Planning: 2 days
+•	Test Case Design: 3 days
+•	Execution: 5 days
+•	Retesting: 2 days
+
+🔹 Planning Risks and Contingencies
+
+•	Risk: Server down → Use backup server
+ 
+•	Risk: Delay in build → Adjust timeline
+
+🔹 Approvals
+
+•	Test Manager – Approves test plan
+•	Project Manager – Approves schedule

@@ -1,0 +1,121 @@
+Q1) Design a Test Plan for Login Module.	15
+🔹 Test Plan Identifier TP_LOGIN_01
+ 
+🔹 Introduction
+This document describes the testing approach for the Login Module of the application. The module allows users to access the system using valid credentials.
+🔹 Purpose
+To verify that the login functionality works correctly, securely, and efficiently.
+
+🔹 Objectives and Tasks
+
+•	Validate login with valid/invalid inputs
+•	Check authentication and authorization
+•	Identify and fix defects
+
+🔹 Scope
+In Scope:
+
+•	Username & Password validation
+•	Login button functionality
+•	Error messages
+
+Out of Scope:
+
+•	Registration module
+•	Payment features
+
+🔹 Test Strategy
+
+•	Functional Testing
+•	Negative Testing
+•	UI Testing
+•	Security Testing
+
+🔹 Test Items
+
+•	Login form
+•	Authentication system
+•	Database validation
+
+ 
+🔹 Software Risk Issues
+
+•	Unauthorized access
+•	SQL Injection attacks
+•	Server downtime
+
+🔹 Features to be Tested
+
+•	Valid login
+•	Invalid login
+•	Empty fields validation
+•	Password masking
+•	Error messages
+
+🔹 Features Not to be Tested
+
+•	Payment system
+•	External integrations
+
+🔹 Approach
+
+•	Design test cases
+•	Execute test cases
+•	Log defects
+•	Retest after fixes
+
+🔹 Item Pass / Fail Criteria
+
+•	Pass: Output matches expected result
+•	Fail: Any deviation
+
+🔹 Suspension Criteria and Resumption
+
+•	Suspend if system crashes or build fails
+•	Resume after fix and stable build
+
+🔹 Test Deliverables
+
+•	Test Plan
+•	Test Cases
+•	Defect Report
+•	Test Summary Report
+ 
+ 
+🔹 Remaining Test Tasks
+
+•	Regression testing
+•	Final validation
+
+🔹 Environmental Needs
+
+•	Browser (Chrome, Firefox)
+•	Internet connection
+•	Test server
+
+🔹 Staffing and Training Needs
+
+•	QA testers
+•	Basic training on login module
+
+🔹 Responsibilities
+
+•	Tester: Execute test cases
+•	Developer: Fix defects
+•	Test Lead: Monitor process
+
+🔹 Schedule
+
+•	Planning: 1–2 days
+•	Test Case Design: 2 days
+•	Execution: 3 days
+•	Retesting: 2 days
+
+🔹 Planning Risks and Contingencies
+
+•	Risk: Server failure → Backup server
+•	Risk: Delay in build → Adjust schedule
+
+🔹 Approvals
+Test Manager	|
+Project Manager	

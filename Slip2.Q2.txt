@@ -1,0 +1,30 @@
+Q2) Write a Java Program to calculate maximum of given 2 numbers. Design test cases for this code. 15M import java.util.Scanner;
+
+public class MaxNumber {
+public static void main(String[] args) { Scanner sc = new Scanner(System.in);
+
+System.out.print("Enter first number: "); int a = sc.nextInt();
+
+System.out.print("Enter second number: "); int b = sc.nextInt();
+
+if (a > b) {
+System.out.println("Maximum number is: " + a);
+} else if (b > a) {
+System.out.println("Maximum number is: " + b);
+} else {
+System.out.println("Both numbers are equal");
+}
+}
+}
+
+TC ID	Input A	Input B	Expected Output	Actual Output	Status
+TC_01	10	5	Max = 10	10	Pass
+TC_02	3	8	Max = 8	8	Pass
+TC_03	7	7	Both equal	Both equal	Pass
+TC_04	-5	-2	Max = -2	-2	Pass
+TC_05	-3	4	Max = 4	4	Pass
+TC_06	0	0	Both equal	Both equal	Pass
+TC_07	0	5	Max = 5	5	Pass
+TC_08	999	1000	Max = 1000	1000	Pass
+TC_09	-100	100	Max = 100	100	Pass
+TC_10 Integer.MAX Integer.MIN Max = Integer.MAX Correct	Pass
